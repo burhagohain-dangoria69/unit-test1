@@ -1411,26 +1411,46 @@
       line-height: 1.8;
     }
 
+    /* extra for medal list in CS */
+    .medal-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    .medal-list li {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 0;
+      border-bottom: 1px solid var(--blue-pale);
+      font-family: 'Inter', sans-serif;
+      font-size: 14px;
+      color: var(--ink-soft);
+    }
+    .medal-list li:last-child { border-bottom: none; }
+    .medal-icon {
+      font-size: 18px;
+      width: 24px;
+      text-align: center;
+      flex-shrink: 0;
+    }
+
     @media print {
       body {
         background: #fff;
       }
-
       .page {
         box-shadow: none;
         max-width: 100%;
       }
-
       .section {
         padding: 32px 28px;
       }
-
       .cover,
       .final-page {
         -webkit-print-color-adjust: exact;
         print-color-adjust: exact;
       }
-
       .section {
         page-break-inside: avoid;
       }
@@ -1440,17 +1460,9 @@
       .reveal {
         animation: fadeUp 0.6s ease both;
       }
-
       @keyframes fadeUp {
-        from {
-          opacity: 0;
-          transform: translateY(14px);
-        }
-
-        to {
-          opacity: 1;
-          transform: translateY(0);
-        }
+        from { opacity: 0; transform: translateY(14px); }
+        to { opacity: 1; transform: translateY(0); }
       }
     }
   </style>
@@ -1576,7 +1588,7 @@
       </div>
     </section>
 
-    <!-- ============ SECTION 2: CONFIRMED SYLLABUS ============ -->
+    <!-- ============ SECTION 2: CONFIRMED SYLLABUS (Languages) ============ -->
     <section class="section" id="confirmed">
       <div class="eyebrow"><span class="num">02</span> No Guesswork Here</div>
       <h2 class="section-title">Confirmed Syllabus</h2>
@@ -1611,10 +1623,6 @@
     <section class="section" id="pcm">
       <div class="eyebrow"><span class="num">03</span> Estimated Coverage</div>
       <h2 class="section-title">PCM Probable Syllabus Analysis</h2>
-      <div class="disclaimer">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="#8a6d2f" stroke-width="1.5"/><path d="M12 8V13" stroke="#8a6d2f" stroke-width="1.7" stroke-linecap="round"/><circle cx="12" cy="16.3" r="0.9" fill="#8a6d2f"/></svg>
-        <p><b>Not officially published.</b> The college has not released the Unit Test syllabus. The coverage below is estimated from classroom progress and completed portions — the most probable scope, but not guaranteed.</p>
-      </div>
       <div class="legend-row">
         <span class="priority high"><span class="pill-dot"></span>High Priority</span>
         <span class="priority medium"><span class="pill-dot"></span>Medium Priority</span>
@@ -1630,6 +1638,11 @@
           </div>
           <div style="text-align:right;"><div class="stars">★★★★★</div><span class="priority high" style="margin-top:6px;"><span class="pill-dot"></span>High Priority</span></div>
         </div>
+        <div class="disclaimer" style="margin: 30px 15px 0 15px;">
+  <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="#8a6d2f" stroke-width="1.5"/><path d="M12 8V13" stroke="#8a6d2f" stroke-width="1.7" stroke-linecap="round"/><circle cx="12" cy="16.3" r="0.9" fill="#8a6d2f"/></svg>
+  <p><b>Not officially published.</b> The college has not released the Unit Test syllabus. The coverage below is estimated from classroom progress and completed portions — the most probable scope, but not guaranteed.</p>
+</div>
+
         <div class="subject-body">
           <div>
             <p class="topics-label" style="margin-bottom:14px;">Most Probable Coverage</p>
@@ -1653,32 +1666,72 @@
         </div>
       </div>
 
-      <!-- CHEMISTRY (abbreviated for brevity, same as original) -->
-      <div class="subject-block"><div class="subject-head"><div class="subject-head-left"><div class="subject-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M9 2V8L4 18C3.4 19.2 4.3 20.5 5.6 20.5H18.4C19.7 20.5 20.6 19.2 20 18L15 8V2" stroke="#fff" stroke-width="1.4" stroke-linejoin="round"/><path d="M7 2H17" stroke="#fff" stroke-width="1.4" stroke-linecap="round"/><circle cx="9.5" cy="15" r="1" fill="#fff"/><circle cx="14" cy="17" r="1.2" fill="#fff"/><circle cx="12" cy="13" r="0.8" fill="#fff"/></svg></div><div><h3>Chemistry</h3><div class="weightage">Likely Weightage — High</div></div></div><div style="text-align:right;"><div class="stars">★★★★★</div><span class="priority high"><span class="pill-dot"></span>High Priority</span></div></div><div class="subject-body"><div><p class="topics-label">Most Probable Coverage</p><ul class="coverage-list"><li><div class="cov-icon complete"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M4 12L9 17L20 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="cov-text"><b>Solutions</b><span>Beginning portions taught</span></div></li><li><div class="cov-icon complete"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M4 12L9 17L20 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="cov-text"><b>Electrochemistry</b><span>Complete</span></div></li><li><div class="cov-icon complete"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M4 12L9 17L20 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="cov-text"><b>Coordination Compounds</b><span>Up to Werner's Theory</span></div></li><li><div class="cov-icon complete"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M4 12L9 17L20 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="cov-text"><b>Haloalkanes and Haloarenes</b><span>Approx. half chapter</span></div></li><li><div class="cov-icon complete"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M4 12L9 17L20 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="cov-text"><b>Alcohols, Phenols and Ethers</b><span>Approx. half chapter</span></div></li></ul></div><div><div class="confidence-strip"><div class="confidence-box"><div class="cb-label">Confidence</div><div class="cb-value">Medium–High</div></div></div><p class="topics-label">Important Areas</p><div class="topic-tags"><span>Concentration Terms</span><span>Electrochemical Cells</span><span>Nernst Equation</span><span>Conductance</span><span>Werner's Theory</span><span>Primary & Secondary Valency</span><span>Haloalkane Prep.</span><span>Alcohol Classification</span></div></div></div></div>
+      <!-- CHEMISTRY -->
+      <div class="subject-block"><div class="subject-head"><div class="subject-head-left"><div class="subject-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M9 2V8L4 18C3.4 19.2 4.3 20.5 5.6 20.5H18.4C19.7 20.5 20.6 19.2 20 18L15 8V2" stroke="#fff" stroke-width="1.4" stroke-linejoin="round"/><path d="M7 2H17" stroke="#fff" stroke-width="1.4" stroke-linecap="round"/><circle cx="9.5" cy="15" r="1" fill="#fff"/><circle cx="14" cy="17" r="1.2" fill="#fff"/><circle cx="12" cy="13" r="0.8" fill="#fff"/></svg></div><div><h3>Chemistry</h3><div class="weightage">Likely Weightage — High</div></div></div><div style="text-align:right;"><div class="stars">★★★★★</div><span class="priority high"><span class="pill-dot"></span>High Priority</span></div></div> <div class="disclaimer" style="margin: 30px 15px 0 15px;">
+  <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="#8a6d2f" stroke-width="1.5"/><path d="M12 8V13" stroke="#8a6d2f" stroke-width="1.7" stroke-linecap="round"/><circle cx="12" cy="16.3" r="0.9" fill="#8a6d2f"/></svg>
+  <p><b>Not officially published.</b> The college has not released the Unit Test syllabus. The coverage below is estimated from classroom progress and completed portions — the most probable scope, but not guaranteed.</p>
+</div>
+<div class="subject-body"><div><p class="topics-label">Most Probable Coverage</p><ul class="coverage-list"><li><div class="cov-icon complete"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M4 12L9 17L20 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="cov-text"><b>Solutions</b><span>Beginning portions taught</span></div></li><li><div class="cov-icon complete"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M4 12L9 17L20 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="cov-text"><b>Electrochemistry</b><span>Complete</span></div></li><li><div class="cov-icon complete"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M4 12L9 17L20 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="cov-text"><b>Coordination Compounds</b><span>Up to Werner's Theory</span></div></li><li><div class="cov-icon complete"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M4 12L9 17L20 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="cov-text"><b>Haloalkanes and Haloarenes</b><span>Approx. half chapter</span></div></li><li><div class="cov-icon complete"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M4 12L9 17L20 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="cov-text"><b>Alcohols, Phenols and Ethers</b><span>Approx. half chapter</span></div></li></ul></div><div><div class="confidence-strip"><div class="confidence-box"><div class="cb-label">Confidence</div><div class="cb-value">Medium–High</div></div></div><p class="topics-label">Important Areas</p><div class="topic-tags"><span>Concentration Terms</span><span>Electrochemical Cells</span><span>Nernst Equation</span><span>Conductance</span><span>Werner's Theory</span><span>Primary & Secondary Valency</span><span>Haloalkane Prep.</span><span>Alcohol Classification</span></div></div></div></div>
 
       <!-- MATHEMATICS -->
-      <div class="subject-block"><div class="subject-head"><div class="subject-head-left"><div class="subject-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M4 4H20V8H17L13 17H10L7 8H4V4Z" stroke="#fff" stroke-width="1.3" stroke-linejoin="round"/><path d="M10 17L7 20" stroke="#fff" stroke-width="1.3" stroke-linecap="round"/><path d="M13 17L16 20" stroke="#fff" stroke-width="1.3" stroke-linecap="round"/></svg></div><div><h3>Mathematics</h3><div class="weightage">Likely Weightage — High</div></div></div><div style="text-align:right;"><div class="stars">★★★★★</div><span class="priority high"><span class="pill-dot"></span>High Priority</span></div></div><div class="subject-body"><div><p class="topics-label">Most Probable Coverage</p><ul class="coverage-list"><li><div class="cov-icon complete"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M4 12L9 17L20 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="cov-text"><b>Relations and Functions</b><span>Complete</span></div></li><li><div class="cov-icon complete"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M4 12L9 17L20 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="cov-text"><b>Inverse Trigonometric Functions</b><span>Complete</span></div></li><li><div class="cov-icon complete"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M4 12L9 17L20 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="cov-text"><b>Matrices</b><span>Complete</span></div></li><li><div class="cov-icon complete"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M4 12L9 17L20 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="cov-text"><b>Continuity and Differentiability</b><span>Up to Exercise 5.1</span></div></li></ul></div><div><div class="confidence-strip"><div class="confidence-box"><div class="cb-label">Confidence</div><div class="cb-value">Very High</div></div></div><p class="topics-label">Important Areas</p><div class="topic-tags"><span>Types of Relations</span><span>Functions</span><span>Domain & Range</span><span>Inverse Trig. Identities</span><span>Matrix Operations</span><span>Continuity</span><span>Basic Differentiability</span></div></div></div></div>
+      <div class="subject-block"><div class="subject-head"><div class="subject-head-left"><div class="subject-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M4 4H20V8H17L13 17H10L7 8H4V4Z" stroke="#fff" stroke-width="1.3" stroke-linejoin="round"/><path d="M10 17L7 20" stroke="#fff" stroke-width="1.3" stroke-linecap="round"/><path d="M13 17L16 20" stroke="#fff" stroke-width="1.3" stroke-linecap="round"/></svg></div><div><h3>Mathematics</h3><div class="weightage">Likely Weightage — High</div></div></div><div style="text-align:right;"><div class="stars">★★★★★</div><span class="priority high"><span class="pill-dot"></span>High Priority</span></div></div> <div class="disclaimer" style="margin: 30px 15px 0 15px;">
+  <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="#8a6d2f" stroke-width="1.5"/><path d="M12 8V13" stroke="#8a6d2f" stroke-width="1.7" stroke-linecap="round"/><circle cx="12" cy="16.3" r="0.9" fill="#8a6d2f"/></svg>
+  <p><b>Not officially published.</b> The college has not released the Unit Test syllabus. The coverage below is estimated from classroom progress and completed portions — the most probable scope, but not guaranteed.</p>
+</div>
+<div class="subject-body"><div><p class="topics-label">Most Probable Coverage</p><ul class="coverage-list"><li><div class="cov-icon complete"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M4 12L9 17L20 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="cov-text"><b>Relations and Functions</b><span>Complete</span></div></li><li><div class="cov-icon complete"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M4 12L9 17L20 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="cov-text"><b>Inverse Trigonometric Functions</b><span>Complete</span></div></li><li><div class="cov-icon complete"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M4 12L9 17L20 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="cov-text"><b>Matrices</b><span>Complete</span></div></li><li><div class="cov-icon complete"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M4 12L9 17L20 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="cov-text"><b>Continuity and Differentiability</b><span>Up to Exercise 5.1</span></div></li></ul></div><div><div class="confidence-strip"><div class="confidence-box"><div class="cb-label">Confidence</div><div class="cb-value">Very High</div></div></div><p class="topics-label">Important Areas</p><div class="topic-tags"><span>Types of Relations</span><span>Functions</span><span>Domain & Range</span><span>Inverse Trig. Identities</span><span>Matrix Operations</span><span>Continuity</span><span>Basic Differentiability</span></div></div></div></div>
     </section>
 
-    <!-- ============ SECTION 4A: COMPUTER SCIENCE (ELECTIVE) ============ -->
+    <!-- ============ SECTION 4A: COMPUTER SCIENCE (CONFIRMED OFFICIAL SYLLABUS) ============ -->
     <section class="section elective-content cs-content" id="cs">
-      <div class="eyebrow"><span class="num">04</span> No Confirmed Source</div>
-      <h2 class="section-title">Computer Science Strategy</h2>
-      <div class="strategy-note">
-        <div class="icon-circle"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="12" rx="1.5" stroke="#fff" stroke-width="1.4"/><path d="M8 20H16" stroke="#fff" stroke-width="1.4" stroke-linecap="round"/><path d="M12 16V20" stroke="#fff" stroke-width="1.4"/><path d="M7 9L9.5 11L7 13" stroke="#fff" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 13H15" stroke="#fff" stroke-width="1.3" stroke-linecap="round"/></svg></div>
-        <div>
-          <h3>Prepare from classroom coverage, not a fixed syllabus</h3>
-          <p>Since no official syllabus is available for this paper, prepare according to the latest classroom coverage and practical notes. Focus primarily on topics completed in class and previously discussed programs.</p>
-          <span class="priority medium"><span class="pill-dot"></span>Medium Priority</span>
+      <div class="eyebrow"><span class="num">04</span> Official Syllabus</div>
+      <h2 class="section-title">Computer Science — Confirmed Syllabus & Strategy</h2>
+      <div class="subject-block">
+        <div class="subject-head">
+          <div class="subject-head-left">
+            <div class="subject-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="12" rx="1.5" stroke="#fff" stroke-width="1.4"/><path d="M8 20H16" stroke="#fff" stroke-width="1.4" stroke-linecap="round"/><path d="M12 16V20" stroke="#fff" stroke-width="1.4"/><path d="M7 9L9.5 11L7 13" stroke="#fff" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 13H15" stroke="#fff" stroke-width="1.3" stroke-linecap="round"/></svg></div>
+            <div><h3>Computer Science</h3><div class="weightage">Likely Weightage — Very High</div></div>
+          </div>
+          <div style="text-align:right;"><div class="stars">★★★★★</div><span class="priority high" style="margin-top:6px;"><span class="pill-dot"></span>High Priority</span></div>
+        </div>
+        <div class="subject-body">
+          <div>
+            <p class="topics-label">Official Syllabus</p>
+            <ul class="coverage-list">
+              <li><div class="cov-icon complete"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M4 12L9 17L20 6" stroke="currentColor" stroke-width="2.4"/></svg></div><div class="cov-text"><b>Types of Loops</b><span>Complete</span></div></li>
+              <li><div class="cov-icon complete"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M4 12L9 17L20 6" stroke="currentColor" stroke-width="2.4"/></svg></div><div class="cov-text"><b>Structure, Class, Object and Class Access Modifiers</b><span>Complete</span></div></li>
+              <li><div class="cov-icon complete"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M4 12L9 17L20 6" stroke="currentColor" stroke-width="2.4"/></svg></div><div class="cov-text"><b>Characteristics of Object-Oriented Programming Language</b><span>Complete</span></div></li>
+              <li><div class="cov-icon complete"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M4 12L9 17L20 6" stroke="currentColor" stroke-width="2.4"/></svg></div><div class="cov-text"><b>Database and DBMS</b><span>Complete</span></div></li>
+              <li><div class="cov-icon complete"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M4 12L9 17L20 6" stroke="currentColor" stroke-width="2.4"/></svg></div><div class="cov-text"><b>Basic OOP with C++ Program Structure</b><span>Complete</span></div></li>
+              <li><div class="cov-icon complete"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M4 12L9 17L20 6" stroke="currentColor" stroke-width="2.4"/></svg></div><div class="cov-text"><b>Data Structure</b><span>Complete</span></div></li>
+            </ul>
+            <span class="status-confirmed" style="margin-top:16px;"><span class="pill-dot"></span>100% Confirmed</span>
+          </div>
+          <div>
+            <div class="confidence-strip"><div class="confidence-box"><div class="cb-label">Confidence</div><div class="cb-value">Extremely High</div></div></div>
+            <p class="topics-label">Most Important Topics (AI Analysis)</p>
+            <ul class="medal-list">
+              <li><span class="medal-icon">🥇</span> Class, Object and Access Modifiers</li>
+              <li><span class="medal-icon">🥈</span> OOP Characteristics</li>
+              <li><span class="medal-icon">🥉</span> Basic OOP Program Structure</li>
+              <li><span class="medal-icon">4️⃣</span> Loops</li>
+              <li><span class="medal-icon">5️⃣</span> Database and DBMS</li>
+              <li><span class="medal-icon">6️⃣</span> Data Structure</li>
+            </ul>
+          </div>
+        </div>
+        <div class="ai-prediction">
+          <div class="ai-prediction-label"><svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M12 2L14 8L20 10L14 12L12 18L10 12L4 10L10 8L12 2Z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg> AI Recommendation</div>
+          <p><b>Priority 1:</b> Class, Object and Access Modifiers <br> <b>Priority 2:</b> Characteristics of OOP <br> <b>Priority 3:</b> Basic OOP Program Structure <br> <b>Priority 4:</b> Types of Loops <br> <b>Priority 5:</b> Database and DBMS <br> <b>Priority 6:</b> Data Structure</p>
+          <p style="margin-top:12px;"><b>Exam Readiness Tip:</b> If time is limited, first master: <b>Loops • Class & Object • OOP Characteristics • DBMS Basics</b>. These topics alone are likely to cover a significant portion of the Computer Science paper.</p>
         </div>
       </div>
     </section>
 
     <!-- ============ SECTION 4B: BIOLOGY (ELECTIVE) ============ -->
     <section class="section elective-content bio-content hidden" id="bio">
-      <div class="eyebrow"><span class="num">04</span> Highly Probable Coverage</div>
-      <h2 class="section-title">Biology Syllabus & Analysis</h2>
-      <p class="section-sub">Based on completed classroom portions — extremely high confidence, very high weightage.</p>
+      <div class="eyebrow"><span class="num">04</span></div>
+
+      </div>
       <div class="subject-block">
         <div class="subject-head">
           <div class="subject-head-left">
@@ -1687,12 +1740,16 @@
           </div>
           <div style="text-align:right;"><div class="stars">★★★★★</div><span class="priority high"><span class="pill-dot"></span>High Priority</span></div>
         </div>
+        <div class="disclaimer" style="margin: 30px 15px 0 15px;">
+  <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="#8a6d2f" stroke-width="1.5"/><path d="M12 8V13" stroke="#8a6d2f" stroke-width="1.7" stroke-linecap="round"/><circle cx="12" cy="16.3" r="0.9" fill="#8a6d2f"/></svg>
+  <p><b>Not officially published.</b> The college has not released the Unit Test syllabus. The coverage below is estimated from classroom progress and completed portions — the most probable scope, but not guaranteed.</p>
+</div>
         <div class="subject-body">
           <div>
             <p class="topics-label">Completed Chapters</p>
             <ul class="coverage-list">
               <li><div class="cov-icon complete"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M4 12L9 17L20 6" stroke="currentColor" stroke-width="2.4"/></svg></div><div class="cov-text"><b>Sexual Reproduction in Flowering Plants</b><span>Complete</span></div></li>
-              <li><div class="cov-icon complete"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M4 12L9 17L20 6" stroke="currentColor" stroke-width="2.4"/></svg></div><div class="cov-text"><b>Human Reproduction</b><span>Complete (NCERT)</span></div></li>
+              <li><div class="cov-icon complete"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M4 12L9 17L20 6" stroke="currentColor" stroke-width="2.4"/></svg></div><div class="cov-text"><b>Human Reproduction</b></div></li>
               <li><div class="cov-icon complete"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M4 12L9 17L20 6" stroke="currentColor" stroke-width="2.4"/></svg></div><div class="cov-text"><b>Principles of Inheritance and Variation</b><span>Complete</span></div></li>
               <li><div class="cov-icon complete"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M4 12L9 17L20 6" stroke="currentColor" stroke-width="2.4"/></svg></div><div class="cov-text"><b>Evolution</b><span>Complete</span></div></li>
               <li><div class="cov-icon complete"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M4 12L9 17L20 6" stroke="currentColor" stroke-width="2.4"/></svg></div><div class="cov-text"><b>Biotechnology: Principles & Processes</b><span>Complete</span></div></li>
@@ -1726,14 +1783,14 @@
       <h2 class="section-title">Subject-Wise Preparation Priority</h2>
       <p class="section-sub">Ranked by a combination of probable weightage, syllabus certainty, and revision urgency.</p>
 
-      <!-- Ranking for Computer Science (default) -->
+      <!-- Ranking for Computer Science (updated) -->
       <div class="rank-table elective-content cs-content" id="rank-cs">
         <div class="rank-row"><div class="rank-num">1</div><div class="rank-subject">Physics</div><div class="rank-reason">Largest confirmed coverage, highest probability of questions.</div></div>
-        <div class="rank-row"><div class="rank-num">2</div><div class="rank-subject">Chemistry</div><div class="rank-reason">Largest uncertain syllabus, spanning multiple chapters.</div></div>
-        <div class="rank-row"><div class="rank-num">3</div><div class="rank-subject">Mathematics</div><div class="rank-reason">Conceptual but comparatively well-defined syllabus.</div></div>
-        <div class="rank-row"><div class="rank-num">4</div><div class="rank-subject">English</div><div class="rank-reason">Fully confirmed and limited syllabus.</div></div>
-        <div class="rank-row"><div class="rank-num">5</div><div class="rank-subject">Alternative English</div><div class="rank-reason">Fully confirmed and limited syllabus.</div></div>
-        <div class="rank-row"><div class="rank-num">6</div><div class="rank-subject">Computer Science</div><div class="rank-reason">Depends entirely on classroom coverage.</div></div>
+        <div class="rank-row"><div class="rank-num">2</div><div class="rank-subject">Chemistry</div><div class="rank-reason">Broad syllabus with some uncertainty.</div></div>
+        <div class="rank-row"><div class="rank-num">3</div><div class="rank-subject">Mathematics</div><div class="rank-reason">Conceptual but well-defined syllabus.</div></div>
+        <div class="rank-row"><div class="rank-num">4</div><div class="rank-subject">Computer Science</div><div class="rank-reason">Officially confirmed syllabus, high scoring potential.</div></div>
+        <div class="rank-row"><div class="rank-num">5</div><div class="rank-subject">English</div><div class="rank-reason">Fully confirmed and limited syllabus.</div></div>
+        <div class="rank-row"><div class="rank-num">6</div><div class="rank-subject">Alternative English</div><div class="rank-reason">Fully confirmed and limited syllabus.</div></div>
       </div>
 
       <!-- Ranking for Biology -->
@@ -1753,7 +1810,7 @@
       <h2 class="section-title">Final Revision Roadmap</h2>
       <div class="phase-rail">
         <div class="phase"><div class="phase-label">Phase 1</div><h3>Complete the PCM Syllabus</h3><div class="phase-cols"><div class="phase-card"><h4>Physics</h4><ul><li>Electrostatics</li><li>Current Electricity</li><li>Ray Optics</li><li>Semiconductors</li></ul></div><div class="phase-card"><h4>Chemistry</h4><ul><li>Electrochemistry</li><li>Coordination Compounds</li></ul></div><div class="phase-card"><h4>Mathematics</h4><ul><li>Relations</li><li>Inverse Trig. Functions</li><li>Matrices</li></ul></div></div></div>
-        <div class="phase"><div class="phase-label">Phase 2</div><h3>Languages & Elective</h3><div class="phase-cols"><div class="phase-card"><h4>English & Alt. English</h4><ul><li>All confirmed poems</li><li>Themes, devices, short answers</li></ul></div><div class="phase-card"><h4>Elective (CS / Bio)</h4><ul><li>Classroom notes</li><li>Practical / diagram practice</li></ul></div><div class="phase-card"><h4>Focus Areas</h4><div class="focus-tags"><span>Poetic Devices</span><span>Definitions</span><span>Diagrams</span></div></div></div></div>
+        <div class="phase"><div class="phase-label">Phase 2</div><h3>Languages & Elective</h3><div class="phase-cols"><div class="phase-card"><h4>English & Alt. English</h4><ul><li>All confirmed poems</li><li>Themes, devices, short answers</li></ul></div><div class="phase-card"><h4>Elective (CS / Bio)</h4><ul><li>Based on syllabus</li><li>Practical Program Code / diagram practice</li></ul></div><div class="phase-card"><h4>Focus Areas</h4><div class="focus-tags"><span>Poetic Devices</span><span>Definitions</span><span>Diagrams</span></div></div></div></div>
         <div class="phase"><div class="phase-label">Phase 3</div><h3>Final Revision</h3><div class="focus-tags"><span>Formula Revision</span><span>Numericals</span><span>NCERT Examples</span><span>Important Definitions</span><span>Previous Class Notes</span></div></div>
       </div>
     </section>
@@ -1767,7 +1824,7 @@
         <div class="analysis-card"><div class="a-label">Most Important Subjects</div><div class="a-value">Physics &amp; Elective<small>Largest confirmed coverage — standout</small></div></div>
         <div class="analysis-card"><div class="a-label">Most Scoring Subject</div><div class="a-value">Mathematics<small>Well-defined, conceptual marks</small></div></div>
         <div class="analysis-card"><div class="a-label">Most Predictable Papers</div><div class="a-value">English &amp; Alt. English<small>100% confirmed syllabus</small></div></div>
-        <div class="analysis-card"><div class="a-label">Highest Uncertainty</div><div class="a-value">Chemistry &amp; Elective<small>No official syllabus published</small></div></div>
+        <div class="analysis-card"><div class="a-label">Highest Uncertainty</div><div class="a-value">Chemistry<small>Estimated syllabus only</small></div></div>
       </div>
       <div class="distribution"><h4>Recommended Study Time Distribution</h4>
         <div class="dist-row"><div class="dist-name">Physics</div><div class="dist-bar-track"><div class="dist-bar-fill" style="width:100%"></div></div><div class="dist-pct">30%</div></div>
@@ -1803,23 +1860,18 @@ PCMB syllabus is estimated from classroom progress and may differ from the final
 
       function setElective(elective) {
         const isCS = elective === 'cs';
-        // Update buttons
         btnCS.classList.toggle('active', isCS);
         btnBio.classList.toggle('active', !isCS);
         btnCS.setAttribute('aria-checked', isCS);
         btnBio.setAttribute('aria-checked', !isCS);
-        // Toggle sections
         csContents.forEach(el => el.classList.toggle('hidden', !isCS));
         bioContents.forEach(el => el.classList.toggle('hidden', isCS));
-        // Toggle routine rows
         csRows.forEach(el => el.classList.toggle('hidden', !isCS));
         bioRows.forEach(el => el.classList.toggle('hidden', isCS));
       }
 
       btnCS.addEventListener('click', () => setElective('cs'));
       btnBio.addEventListener('click', () => setElective('bio'));
-
-      // Default CS active already set via HTML classes
     })();
   </script>
 </body>
